@@ -1,0 +1,14 @@
+name: MaxGame
+author: MaxJDK
+version: 0.0.1
+main: dev.maxprime.MaxGame
+commands:
+  ping:
+    description: Test if your chat packets are being received and handled OK.
+    usage: /ping
+  start:
+    description: Starts the minigame.
+    usage: /start <player1> <player2>
+  mode:
+    description: Sets the mode of the minigame.
+    usage: /mode <normal|god|kb>
